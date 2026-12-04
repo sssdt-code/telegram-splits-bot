@@ -1,7 +1,7 @@
 {
   "seen": [],
   "daily_reports": {
-    "splits": "2026-12-03"
+    "splits": "2026-12-04"
   },
   "announced": {
     "MYND|2026-12-07|2:15": {
@@ -10,7 +10,7 @@
       "exchange": "NYSE American",
       "date": "2026-12-07",
       "ratio": "2:15",
-      "days_left": 4,
+      "days_left": 3,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "SITM|2026-12-07|3:1": {
@@ -19,7 +19,7 @@
       "exchange": "NASDAQ",
       "date": "2026-12-07",
       "ratio": "3:1",
-      "days_left": 4,
+      "days_left": 3,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "AAOG|2026-12-09|1:50": {
@@ -28,7 +28,7 @@
       "exchange": "BATS",
       "date": "2026-12-09",
       "ratio": "1:50",
-      "days_left": 6,
+      "days_left": 5,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "AEHG|2026-12-09|1:10": {
@@ -37,7 +37,7 @@
       "exchange": "BATS",
       "date": "2026-12-09",
       "ratio": "1:10",
-      "days_left": 6,
+      "days_left": 5,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "ASTG|2026-12-09|1:10": {
@@ -46,7 +46,7 @@
       "exchange": "BATS",
       "date": "2026-12-09",
       "ratio": "1:10",
-      "days_left": 6,
+      "days_left": 5,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "AXTL|2026-12-09|1:40": {
@@ -55,7 +55,7 @@
       "exchange": "BATS",
       "date": "2026-12-09",
       "ratio": "1:40",
-      "days_left": 6,
+      "days_left": 5,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "CBRG|2026-12-09|1:40": {
@@ -64,7 +64,7 @@
       "exchange": "BATS",
       "date": "2026-12-09",
       "ratio": "1:40",
-      "days_left": 6,
+      "days_left": 5,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "CIEG|2026-12-09|1:10": {
@@ -73,7 +73,7 @@
       "exchange": "BATS",
       "date": "2026-12-09",
       "ratio": "1:10",
-      "days_left": 6,
+      "days_left": 5,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "COHH|2026-12-09|1:10": {
@@ -82,7 +82,7 @@
       "exchange": "BATS",
       "date": "2026-12-09",
       "ratio": "1:10",
-      "days_left": 6,
+      "days_left": 5,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "FOMG|2026-12-09|1:10": {
@@ -91,7 +91,7 @@
       "exchange": "BATS",
       "date": "2026-12-09",
       "ratio": "1:10",
-      "days_left": 6,
+      "days_left": 5,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "FPSX|2026-12-09|1:20": {
@@ -100,7 +100,7 @@
       "exchange": "BATS",
       "date": "2026-12-09",
       "ratio": "1:20",
-      "days_left": 6,
+      "days_left": 5,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "SNDG|2026-12-09|1:10": {
@@ -109,7 +109,7 @@
       "exchange": "BATS",
       "date": "2026-12-09",
       "ratio": "1:10",
-      "days_left": 6,
+      "days_left": 5,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "ACP|2026-12-07|1:4": {
@@ -118,7 +118,7 @@
       "exchange": "NYSE",
       "date": "2026-12-07",
       "ratio": "1:4",
-      "days_left": 4,
+      "days_left": 3,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "COHX|2026-12-15|1:4": {
@@ -127,7 +127,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 12,
+      "days_left": 11,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "ONDU|2026-12-15|1:4": {
@@ -136,7 +136,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 12,
+      "days_left": 11,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "PATX|2026-12-15|1:4": {
@@ -145,7 +145,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 12,
+      "days_left": 11,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "WDCX|2026-12-15|1:4": {
@@ -154,7 +154,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 12,
+      "days_left": 11,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "WULX|2026-12-15|1:4": {
@@ -163,7 +163,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 12,
+      "days_left": 11,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "ARCX|2026-12-15|1:4": {
@@ -172,7 +172,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 12,
+      "days_left": 11,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "LWLX|2026-12-15|1:4": {
@@ -181,7 +181,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 12,
+      "days_left": 11,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "RMBX|2026-12-15|1:4": {
@@ -190,7 +190,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 12,
+      "days_left": 11,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "NEBX|2026-12-15|1:4": {
@@ -199,7 +199,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 12,
+      "days_left": 11,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "NVTX|2026-12-15|1:4": {
@@ -208,7 +208,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 12,
+      "days_left": 11,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "QBTX|2026-12-15|1:4": {
@@ -217,7 +217,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 12,
+      "days_left": 11,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "UPSX|2026-12-15|1:4": {
@@ -226,7 +226,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 12,
+      "days_left": 11,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "LEUX|2026-12-08|1:10": {
@@ -235,7 +235,7 @@
       "exchange": "BATS",
       "date": "2026-12-08",
       "ratio": "1:10",
-      "days_left": 5,
+      "days_left": 4,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "TGE|2026-12-09|1:15": {
@@ -244,7 +244,7 @@
       "exchange": "NYSE",
       "date": "2026-12-09",
       "ratio": "1:15",
-      "days_left": 6,
+      "days_left": 5,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "CSEX|2026-12-08|1:6": {
@@ -253,7 +253,7 @@
       "exchange": "BATS",
       "date": "2026-12-08",
       "ratio": "1:6",
-      "days_left": 5,
+      "days_left": 4,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "COZX|2026-12-08|1:8": {
@@ -262,7 +262,7 @@
       "exchange": "BATS",
       "date": "2026-12-08",
       "ratio": "1:8",
-      "days_left": 5,
+      "days_left": 4,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "CRDU|2026-12-08|1:8": {
@@ -271,7 +271,7 @@
       "exchange": "BATS",
       "date": "2026-12-08",
       "ratio": "1:8",
-      "days_left": 5,
+      "days_left": 4,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "ONX|2026-12-08|1:6": {
@@ -280,7 +280,7 @@
       "exchange": "BATS",
       "date": "2026-12-08",
       "ratio": "1:6",
-      "days_left": 5,
+      "days_left": 4,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "SNXX|2026-12-08|1:8": {
@@ -289,7 +289,7 @@
       "exchange": "BATS",
       "date": "2026-12-08",
       "ratio": "1:8",
-      "days_left": 5,
+      "days_left": 4,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "LABX|2026-12-08|1:8": {
@@ -298,7 +298,7 @@
       "exchange": "BATS",
       "date": "2026-12-08",
       "ratio": "1:8",
-      "days_left": 5,
+      "days_left": 4,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "CIEX|2026-12-08|1:6": {
@@ -307,7 +307,7 @@
       "exchange": "BATS",
       "date": "2026-12-08",
       "ratio": "1:6",
-      "days_left": 5,
+      "days_left": 4,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "CWVX|2026-12-08|1:8": {
@@ -316,7 +316,7 @@
       "exchange": "BATS",
       "date": "2026-12-08",
       "ratio": "1:8",
-      "days_left": 5,
+      "days_left": 4,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "JOBX|2026-12-08|1:6": {
@@ -325,7 +325,7 @@
       "exchange": "BATS",
       "date": "2026-12-08",
       "ratio": "1:6",
-      "days_left": 5,
+      "days_left": 4,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "RGTU|2026-12-08|1:8": {
@@ -334,7 +334,7 @@
       "exchange": "BATS",
       "date": "2026-12-08",
       "ratio": "1:8",
-      "days_left": 5,
+      "days_left": 4,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "SMU|2026-12-08|1:6": {
@@ -343,7 +343,7 @@
       "exchange": "BATS",
       "date": "2026-12-08",
       "ratio": "1:6",
-      "days_left": 5,
+      "days_left": 4,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "CAN|2026-12-04|1:25": {
@@ -352,7 +352,7 @@
       "exchange": "NASDAQ",
       "date": "2026-12-04",
       "ratio": "1:25",
-      "days_left": 1,
+      "days_left": 0,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "CCHH|2026-12-04|1:3": {
@@ -361,7 +361,7 @@
       "exchange": "NASDAQ",
       "date": "2026-12-04",
       "ratio": "1:3",
-      "days_left": 1,
+      "days_left": 0,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "INVZ|2026-12-04|1:20": {
@@ -370,7 +370,7 @@
       "exchange": "NASDAQ",
       "date": "2026-12-04",
       "ratio": "1:20",
-      "days_left": 1,
+      "days_left": 0,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "CIFG|2026-12-04|1:50": {
@@ -379,7 +379,7 @@
       "exchange": "NASDAQ",
       "date": "2026-12-04",
       "ratio": "1:50",
-      "days_left": 1,
+      "days_left": 0,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "IREG|2026-12-04|1:15": {
@@ -388,7 +388,7 @@
       "exchange": "NASDAQ",
       "date": "2026-12-04",
       "ratio": "1:15",
-      "days_left": 1,
+      "days_left": 0,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "MPG|2026-12-04|1:10": {
@@ -397,7 +397,7 @@
       "exchange": "NASDAQ",
       "date": "2026-12-04",
       "ratio": "1:10",
-      "days_left": 1,
+      "days_left": 0,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "ONDG|2026-12-04|1:20": {
@@ -406,7 +406,7 @@
       "exchange": "NASDAQ",
       "date": "2026-12-04",
       "ratio": "1:20",
-      "days_left": 1,
+      "days_left": 0,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "USGG|2026-12-04|1:20": {
@@ -415,7 +415,7 @@
       "exchange": "NASDAQ",
       "date": "2026-12-04",
       "ratio": "1:20",
-      "days_left": 1,
+      "days_left": 0,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "UUUG|2026-12-04|1:20": {
@@ -424,7 +424,7 @@
       "exchange": "NASDAQ",
       "date": "2026-12-04",
       "ratio": "1:20",
-      "days_left": 1,
+      "days_left": 0,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "MDXH|2026-12-04|1:20": {
@@ -433,25 +433,88 @@
       "exchange": "NASDAQ",
       "date": "2026-12-04",
       "ratio": "1:20",
-      "days_left": 1,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
-    "CHSN|2026-12-03|1:100": {
-      "symbol": "CHSN",
-      "company": "Chanson International Holding",
-      "exchange": "NASDAQ",
-      "date": "2026-12-03",
-      "ratio": "1:100",
       "days_left": 0,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
-    "FCHL|2026-12-03|1:200": {
-      "symbol": "FCHL",
-      "company": "Fitness Champs Holdings Limited",
+    "GLTR|2026-12-21|10:1": {
+      "symbol": "GLTR",
+      "company": "abrdn Physical Precious Metals Basket Shares ETF",
+      "exchange": "NYSE ARCA",
+      "date": "2026-12-21",
+      "ratio": "10:1",
+      "days_left": 17,
+      "source": "https://www.nasdaq.com/market-activity/stock-splits"
+    },
+    "ABTS|2026-12-07|1:22": {
+      "symbol": "ABTS",
+      "company": "Abits Group Inc",
       "exchange": "NASDAQ",
-      "date": "2026-12-03",
+      "date": "2026-12-07",
+      "ratio": "1:22",
+      "days_left": 3,
+      "source": "https://www.nasdaq.com/market-activity/stock-splits"
+    },
+    "CIGL|2026-12-07|1:15": {
+      "symbol": "CIGL",
+      "company": "Concorde International Group Ltd",
+      "exchange": "NASDAQ",
+      "date": "2026-12-07",
+      "ratio": "1:15",
+      "days_left": 3,
+      "source": "https://www.nasdaq.com/market-activity/stock-splits"
+    },
+    "FRSX|2026-12-07|1:10": {
+      "symbol": "FRSX",
+      "company": "Foresight Autonomous Holdings Ltd.",
+      "exchange": "NASDAQ",
+      "date": "2026-12-07",
+      "ratio": "1:10",
+      "days_left": 3,
+      "source": "https://www.nasdaq.com/market-activity/stock-splits"
+    },
+    "YMAT|2026-12-07|1:10": {
+      "symbol": "YMAT",
+      "company": "J-Star Holding Co., Ltd.",
+      "exchange": "NASDAQ",
+      "date": "2026-12-07",
+      "ratio": "1:10",
+      "days_left": 3,
+      "source": "https://www.nasdaq.com/market-activity/stock-splits"
+    },
+    "LABT|2026-12-07|1:17": {
+      "symbol": "LABT",
+      "company": "Lakewood-Amedex Biotherapeutics Inc.",
+      "exchange": "NASDAQ",
+      "date": "2026-12-07",
+      "ratio": "1:17",
+      "days_left": 3,
+      "source": "https://www.nasdaq.com/market-activity/stock-splits"
+    },
+    "OPNW|2026-12-07|1:10": {
+      "symbol": "OPNW",
+      "company": "OpenWorld, Inc.",
+      "exchange": "NASDAQ",
+      "date": "2026-12-07",
+      "ratio": "1:10",
+      "days_left": 3,
+      "source": "https://www.nasdaq.com/market-activity/stock-splits"
+    },
+    "VWAV|2026-12-07|1:200": {
+      "symbol": "VWAV",
+      "company": "VisionWave Holdings, Inc.",
+      "exchange": "NASDAQ",
+      "date": "2026-12-07",
       "ratio": "1:200",
-      "days_left": 0,
+      "days_left": 3,
+      "source": "https://www.nasdaq.com/market-activity/stock-splits"
+    },
+    "VIVS|2026-12-07|1:20": {
+      "symbol": "VIVS",
+      "company": "VivoSim Labs, Inc.",
+      "exchange": "NASDAQ",
+      "date": "2026-12-07",
+      "ratio": "1:20",
+      "days_left": 3,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     }
   }
