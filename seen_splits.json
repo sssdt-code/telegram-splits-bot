@@ -354,6 +354,33 @@
       "ratio": "1:8",
       "days_left": 0,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
+    },
+    "IGC|2026-12-15|1:10": {
+      "symbol": "IGC",
+      "company": "IGC Pharma, Inc.",
+      "exchange": "NYSE American",
+      "date": "2026-12-15",
+      "ratio": "1:10",
+      "days_left": 7,
+      "source": "https://www.nasdaq.com/market-activity/stock-splits"
+    },
+    "PRZO|2026-12-09|1:20": {
+      "symbol": "PRZO",
+      "company": "ParaZero Technologies Ltd.",
+      "exchange": "NASDAQ",
+      "date": "2026-12-09",
+      "ratio": "1:20",
+      "days_left": 1,
+      "source": "https://www.nasdaq.com/market-activity/stock-splits"
+    },
+    "RC|2026-12-08|1:10": {
+      "symbol": "RC",
+      "company": "Ready Capital Corporation",
+      "exchange": "NYSE",
+      "date": "2026-12-08",
+      "ratio": "1:10",
+      "days_left": 0,
+      "source": "https://www.nasdaq.com/market-activity/stock-splits"
     }
   }
 }
