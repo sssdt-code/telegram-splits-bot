@@ -1,106 +1,16 @@
 {
   "seen": [],
   "daily_reports": {
-    "splits": "2026-12-08"
+    "splits": "2026-12-10"
   },
   "announced": {
-    "AAOG|2026-12-09|1:50": {
-      "symbol": "AAOG",
-      "company": "Themes ETF Trust Leverage Shares 2X Long AAOI Daily ETF",
-      "exchange": "BATS",
-      "date": "2026-12-09",
-      "ratio": "1:50",
-      "days_left": 1,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
-    "AEHG|2026-12-09|1:10": {
-      "symbol": "AEHG",
-      "company": "Themes ETF Trust Leverage Shares 2X Long AEHR Daily ETF",
-      "exchange": "BATS",
-      "date": "2026-12-09",
-      "ratio": "1:10",
-      "days_left": 1,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
-    "ASTG|2026-12-09|1:10": {
-      "symbol": "ASTG",
-      "company": "Themes ETF Trust Leverage Shares 2X Long ASTS Daily ETF",
-      "exchange": "BATS",
-      "date": "2026-12-09",
-      "ratio": "1:10",
-      "days_left": 1,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
-    "AXTL|2026-12-09|1:40": {
-      "symbol": "AXTL",
-      "company": "Themes ETF Trust Leverage Shares 2X Long AXTI Daily ETF",
-      "exchange": "BATS",
-      "date": "2026-12-09",
-      "ratio": "1:40",
-      "days_left": 1,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
-    "CBRG|2026-12-09|1:40": {
-      "symbol": "CBRG",
-      "company": "Themes ETF Trust Leverage Shares 2X Long CBRS Daily ETF",
-      "exchange": "BATS",
-      "date": "2026-12-09",
-      "ratio": "1:40",
-      "days_left": 1,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
-    "CIEG|2026-12-09|1:10": {
-      "symbol": "CIEG",
-      "company": "Themes ETF Trust Leverage Shares 2X Long CIEN Daily ETF",
-      "exchange": "BATS",
-      "date": "2026-12-09",
-      "ratio": "1:10",
-      "days_left": 1,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
-    "COHH|2026-12-09|1:10": {
-      "symbol": "COHH",
-      "company": "Themes ETF Trust Leverage Shares 2X Long COHR Daily ETF",
-      "exchange": "BATS",
-      "date": "2026-12-09",
-      "ratio": "1:10",
-      "days_left": 1,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
-    "FOMG|2026-12-09|1:10": {
-      "symbol": "FOMG",
-      "company": "Themes ETF Trust Leverage Shares 2X Long FORM Daily ETF",
-      "exchange": "BATS",
-      "date": "2026-12-09",
-      "ratio": "1:10",
-      "days_left": 1,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
-    "FPSX|2026-12-09|1:20": {
-      "symbol": "FPSX",
-      "company": "Themes ETF Trust Leverage Shares 2X Long FPS Daily ETF",
-      "exchange": "BATS",
-      "date": "2026-12-09",
-      "ratio": "1:20",
-      "days_left": 1,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
-    "SNDG|2026-12-09|1:10": {
-      "symbol": "SNDG",
-      "company": "Themes ETF Trust Leverage Shares 2X Long SNDK Daily ETF",
-      "exchange": "BATS",
-      "date": "2026-12-09",
-      "ratio": "1:10",
-      "days_left": 1,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
     "COHX|2026-12-15|1:4": {
       "symbol": "COHX",
       "company": "Investment Managers Series Trust II Tradr 2X Long COHR Daily E",
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 7,
+      "days_left": 5,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "ONDU|2026-12-15|1:4": {
@@ -109,7 +19,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 7,
+      "days_left": 5,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "PATX|2026-12-15|1:4": {
@@ -118,7 +28,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 7,
+      "days_left": 5,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "WDCX|2026-12-15|1:4": {
@@ -127,7 +37,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 7,
+      "days_left": 5,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "WULX|2026-12-15|1:4": {
@@ -136,7 +46,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 7,
+      "days_left": 5,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "ARCX|2026-12-15|1:4": {
@@ -145,7 +55,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 7,
+      "days_left": 5,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "LWLX|2026-12-15|1:4": {
@@ -154,7 +64,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 7,
+      "days_left": 5,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "RMBX|2026-12-15|1:4": {
@@ -163,7 +73,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 7,
+      "days_left": 5,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "NEBX|2026-12-15|1:4": {
@@ -172,7 +82,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 7,
+      "days_left": 5,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "NVTX|2026-12-15|1:4": {
@@ -181,7 +91,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 7,
+      "days_left": 5,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "QBTX|2026-12-15|1:4": {
@@ -190,7 +100,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 7,
+      "days_left": 5,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "UPSX|2026-12-15|1:4": {
@@ -199,124 +109,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 7,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
-    "LEUX|2026-12-08|1:10": {
-      "symbol": "LEUX",
-      "company": "Investment Managers Series Trust II Tradr 2X Long LEU Daily ET",
-      "exchange": "BATS",
-      "date": "2026-12-08",
-      "ratio": "1:10",
-      "days_left": 0,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
-    "TGE|2026-12-09|1:15": {
-      "symbol": "TGE",
-      "company": "The Generation Essentials Group",
-      "exchange": "NYSE",
-      "date": "2026-12-09",
-      "ratio": "1:15",
-      "days_left": 1,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
-    "CSEX|2026-12-08|1:6": {
-      "symbol": "CSEX",
-      "company": "Investment Managers Series Trust II Tradr 2X Long CLS Daily ET",
-      "exchange": "BATS",
-      "date": "2026-12-08",
-      "ratio": "1:6",
-      "days_left": 0,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
-    "COZX|2026-12-08|1:8": {
-      "symbol": "COZX",
-      "company": "Investment Managers Series Trust II Tradr 2X Long CORZ Daily E",
-      "exchange": "BATS",
-      "date": "2026-12-08",
-      "ratio": "1:8",
-      "days_left": 0,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
-    "CRDU|2026-12-08|1:8": {
-      "symbol": "CRDU",
-      "company": "Investment Managers Series Trust II Tradr 2X Long CRDO Daily E",
-      "exchange": "BATS",
-      "date": "2026-12-08",
-      "ratio": "1:8",
-      "days_left": 0,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
-    "ONX|2026-12-08|1:6": {
-      "symbol": "ONX",
-      "company": "Investment Managers Series Trust II Tradr 2X Long ON Daily ETF",
-      "exchange": "BATS",
-      "date": "2026-12-08",
-      "ratio": "1:6",
-      "days_left": 0,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
-    "SNXX|2026-12-08|1:8": {
-      "symbol": "SNXX",
-      "company": "Investment Managers Series Trust II Tradr 2X Long SNDK Daily E",
-      "exchange": "BATS",
-      "date": "2026-12-08",
-      "ratio": "1:8",
-      "days_left": 0,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
-    "LABX|2026-12-08|1:8": {
-      "symbol": "LABX",
-      "company": "Tradr 2X Long ALAB Daily ETF",
-      "exchange": "BATS",
-      "date": "2026-12-08",
-      "ratio": "1:8",
-      "days_left": 0,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
-    "CIEX|2026-12-08|1:6": {
-      "symbol": "CIEX",
-      "company": "Tradr 2X Long CIEN Daily ETF Tradr 2X Long CIEN Daily ETF",
-      "exchange": "BATS",
-      "date": "2026-12-08",
-      "ratio": "1:6",
-      "days_left": 0,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
-    "CWVX|2026-12-08|1:8": {
-      "symbol": "CWVX",
-      "company": "Tradr 2X Long CRWV Daily ETF",
-      "exchange": "BATS",
-      "date": "2026-12-08",
-      "ratio": "1:8",
-      "days_left": 0,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
-    "JOBX|2026-12-08|1:6": {
-      "symbol": "JOBX",
-      "company": "Tradr 2X Long JOBY Daily ETF",
-      "exchange": "BATS",
-      "date": "2026-12-08",
-      "ratio": "1:6",
-      "days_left": 0,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
-    "RGTU|2026-12-08|1:8": {
-      "symbol": "RGTU",
-      "company": "Tradr 2X Long RGTI Daily ETF",
-      "exchange": "BATS",
-      "date": "2026-12-08",
-      "ratio": "1:8",
-      "days_left": 0,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
-    "SMU|2026-12-08|1:6": {
-      "symbol": "SMU",
-      "company": "Tradr 2X Long SMR Daily ETF",
-      "exchange": "BATS",
-      "date": "2026-12-08",
-      "ratio": "1:6",
-      "days_left": 0,
+      "days_left": 5,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "GLTR|2026-12-21|10:1": {
@@ -325,7 +118,7 @@
       "exchange": "NYSE ARCA",
       "date": "2026-12-21",
       "ratio": "10:1",
-      "days_left": 13,
+      "days_left": 11,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "OPTT|2026-12-14|5:33": {
@@ -334,25 +127,7 @@
       "exchange": "NYSE American",
       "date": "2026-12-14",
       "ratio": "5:33",
-      "days_left": 6,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
-    "AAOG|2026-12-09|1:10": {
-      "symbol": "AAOG",
-      "company": "Themes ETF Trust Leverage Shares 2X Long AAOI Daily ETF",
-      "exchange": "BATS",
-      "date": "2026-12-09",
-      "ratio": "1:10",
-      "days_left": 1,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
-    "APRE|2026-12-08|1:8": {
-      "symbol": "APRE",
-      "company": "Aprea Therapeutics, Inc.",
-      "exchange": "NASDAQ",
-      "date": "2026-12-08",
-      "ratio": "1:8",
-      "days_left": 0,
+      "days_left": 4,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "IGC|2026-12-15|1:10": {
@@ -361,24 +136,15 @@
       "exchange": "NYSE American",
       "date": "2026-12-15",
       "ratio": "1:10",
-      "days_left": 7,
+      "days_left": 5,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
-    "PRZO|2026-12-09|1:20": {
-      "symbol": "PRZO",
-      "company": "ParaZero Technologies Ltd.",
+    "AIFC|2026-12-10|1:40": {
+      "symbol": "AIFC",
+      "company": "AI Financial Corporation",
       "exchange": "NASDAQ",
-      "date": "2026-12-09",
-      "ratio": "1:20",
-      "days_left": 1,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    },
-    "RC|2026-12-08|1:10": {
-      "symbol": "RC",
-      "company": "Ready Capital Corporation",
-      "exchange": "NYSE",
-      "date": "2026-12-08",
-      "ratio": "1:10",
+      "date": "2026-12-10",
+      "ratio": "1:40",
       "days_left": 0,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     }
