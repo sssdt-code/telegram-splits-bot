@@ -1,7 +1,7 @@
 {
   "seen": [],
   "daily_reports": {
-    "splits": "2026-12-11"
+    "splits": "2026-12-12"
   },
   "announced": {
     "COHX|2026-12-15|1:4": {
@@ -10,7 +10,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 4,
+      "days_left": 3,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "ONDU|2026-12-15|1:4": {
@@ -19,7 +19,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 4,
+      "days_left": 3,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "PATX|2026-12-15|1:4": {
@@ -28,7 +28,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 4,
+      "days_left": 3,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "WDCX|2026-12-15|1:4": {
@@ -37,7 +37,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 4,
+      "days_left": 3,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "WULX|2026-12-15|1:4": {
@@ -46,7 +46,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 4,
+      "days_left": 3,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "ARCX|2026-12-15|1:4": {
@@ -55,7 +55,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 4,
+      "days_left": 3,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "LWLX|2026-12-15|1:4": {
@@ -64,7 +64,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 4,
+      "days_left": 3,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "RMBX|2026-12-15|1:4": {
@@ -73,7 +73,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 4,
+      "days_left": 3,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "NEBX|2026-12-15|1:4": {
@@ -82,7 +82,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 4,
+      "days_left": 3,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "NVTX|2026-12-15|1:4": {
@@ -91,7 +91,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 4,
+      "days_left": 3,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "QBTX|2026-12-15|1:4": {
@@ -100,7 +100,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 4,
+      "days_left": 3,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "UPSX|2026-12-15|1:4": {
@@ -109,7 +109,7 @@
       "exchange": "BATS",
       "date": "2026-12-15",
       "ratio": "1:4",
-      "days_left": 4,
+      "days_left": 3,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "GLTR|2026-12-21|10:1": {
@@ -118,7 +118,7 @@
       "exchange": "NYSE ARCA",
       "date": "2026-12-21",
       "ratio": "10:1",
-      "days_left": 10,
+      "days_left": 9,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "OPTT|2026-12-14|5:33": {
@@ -127,7 +127,7 @@
       "exchange": "NYSE American",
       "date": "2026-12-14",
       "ratio": "5:33",
-      "days_left": 3,
+      "days_left": 2,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "IGC|2026-12-15|1:10": {
@@ -136,61 +136,70 @@
       "exchange": "NYSE American",
       "date": "2026-12-15",
       "ratio": "1:10",
-      "days_left": 4,
+      "days_left": 3,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
-    "BLNK|2026-12-11|1:30": {
-      "symbol": "BLNK",
-      "company": "Blink Energy Co.",
+    "QNME|2026-12-21|1:50": {
+      "symbol": "QNME",
+      "company": "Quanome Technologies, Inc.",
       "exchange": "NASDAQ",
-      "date": "2026-12-11",
-      "ratio": "1:30",
-      "days_left": 0,
+      "date": "2026-12-21",
+      "ratio": "1:50",
+      "days_left": 9,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
-    "CETX|2026-12-11|1:6": {
-      "symbol": "CETX",
-      "company": "Cemtrex Inc.",
+    "CENN|2026-12-14|1:25": {
+      "symbol": "CENN",
+      "company": "Cenntro Inc.",
       "exchange": "NASDAQ",
-      "date": "2026-12-11",
-      "ratio": "1:6",
-      "days_left": 0,
+      "date": "2026-12-14",
+      "ratio": "1:25",
+      "days_left": 2,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
-    "CYPH|2026-12-11|1:10": {
-      "symbol": "CYPH",
-      "company": "Cypherpunk Technologies Inc.",
+    "DGNX|2026-12-14|1:10": {
+      "symbol": "DGNX",
+      "company": "Diginex Limited",
       "exchange": "NASDAQ",
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "ratio": "1:10",
-      "days_left": 0,
+      "days_left": 2,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
-    "HPAI|2026-12-11|1:20": {
-      "symbol": "HPAI",
-      "company": "Helport AI Limited",
+    "GMHS|2026-12-14|1:10": {
+      "symbol": "GMHS",
+      "company": "Gamehaus Holdings Inc.",
       "exchange": "NASDAQ",
-      "date": "2026-12-11",
-      "ratio": "1:20",
-      "days_left": 0,
+      "date": "2026-12-14",
+      "ratio": "1:10",
+      "days_left": 2,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
-    "JDZG|2026-12-11|1:20": {
-      "symbol": "JDZG",
-      "company": "JIADE LIMITED",
+    "PCSA|2026-12-14|1:9": {
+      "symbol": "PCSA",
+      "company": "Processa Pharmaceuticals, Inc.",
       "exchange": "NASDAQ",
-      "date": "2026-12-11",
-      "ratio": "1:20",
-      "days_left": 0,
+      "date": "2026-12-14",
+      "ratio": "1:9",
+      "days_left": 2,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
-    "MYSZ|2026-12-11|1:3": {
-      "symbol": "MYSZ",
-      "company": "My Size, Inc.",
+    "RYET|2026-12-14|1:30": {
+      "symbol": "RYET",
+      "company": "Ruanyun Edai Technology Inc.",
       "exchange": "NASDAQ",
-      "date": "2026-12-11",
-      "ratio": "1:3",
-      "days_left": 0,
+      "date": "2026-12-14",
+      "ratio": "1:30",
+      "days_left": 2,
+      "source": "https://www.nasdaq.com/market-activity/stock-splits"
+    },
+    "ZCMD|2026-12-14|1:83": {
+      "symbol": "ZCMD",
+      "company": "ZHONGCHAO INC.",
+      "exchange": "NASDAQ",
+      "date": "2026-12-14",
+      "ratio": "1:83",
+      "days_left": 2,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     }
   }
