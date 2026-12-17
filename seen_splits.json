@@ -1,7 +1,7 @@
 {
   "seen": [],
   "daily_reports": {
-    "splits": "2026-12-16"
+    "splits": "2026-12-17"
   },
   "announced": {
     "GLTR|2026-12-21|10:1": {
@@ -10,7 +10,7 @@
       "exchange": "NYSE ARCA",
       "date": "2026-12-21",
       "ratio": "10:1",
-      "days_left": 5,
+      "days_left": 4,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "QNME|2026-12-21|1:50": {
@@ -19,7 +19,7 @@
       "exchange": "NASDAQ",
       "date": "2026-12-21",
       "ratio": "1:50",
-      "days_left": 5,
+      "days_left": 4,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "IRE|2026-12-22|1:30": {
@@ -28,7 +28,7 @@
       "exchange": "NYSE ARCA",
       "date": "2026-12-22",
       "ratio": "1:30",
-      "days_left": 6,
+      "days_left": 5,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "FBYDP|2026-12-18|2%": {
@@ -37,7 +37,7 @@
       "exchange": "NASDAQ",
       "date": "2026-12-18",
       "ratio": "2%",
-      "days_left": 2,
+      "days_left": 1,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "MEGL|2026-12-17|1:100": {
@@ -46,7 +46,7 @@
       "exchange": "NASDAQ",
       "date": "2026-12-17",
       "ratio": "1:100",
-      "days_left": 1,
+      "days_left": 0,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "DPU|2026-12-17|1:50": {
@@ -55,7 +55,7 @@
       "exchange": "NASDAQ",
       "date": "2026-12-17",
       "ratio": "1:50",
-      "days_left": 1,
+      "days_left": 0,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
     },
     "PMAX|2026-12-17|1:4": {
@@ -64,8 +64,17 @@
       "exchange": "NASDAQ",
       "date": "2026-12-17",
       "ratio": "1:4",
-      "days_left": 1,
+      "days_left": 0,
       "source": "https://www.nasdaq.com/market-activity/stock-splits"
+    },
+    "PWCM|2026-12-21|1:6": {
+      "symbol": "PWCM",
+      "company": "PowerCompute, Inc. - Common Stock",
+      "exchange": "NASDAQ",
+      "date": "2026-12-21",
+      "ratio": "1:6",
+      "days_left": 4,
+      "source": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPa3FjYlF2RFlIbVNXazExbi04alotdk5FMk14WlRyZG9zekFtbVVWOVk5cGJBbFdPYnVLRmpaMENNR3NKazZ6SkFCRzA1M1BkR29CU1ZfU240cFE4X1laSlpBSzNZalFjSW5Tb0lMOV8taWF2SlRfbTlNYWJ6Rkw3a1RjbGJCX3Bhdm4wTVpBdEFLWnJTdkR5NlpSNG1ZTVpIUG44QmpFOUlKZmg4NS1taWtadVI2YUhScjNTQ25UajdISzlBc1FhWlRzTzJGSEQwN3BIY2pTRXR0R0hKamFBOGt4OGRNUkxYNHJTNVVUdHhWNFE?oc=5"
     }
   }
 }
