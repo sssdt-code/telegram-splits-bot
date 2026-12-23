@@ -1,17 +1,7 @@
 {
   "seen": [],
   "daily_reports": {
-    "splits": "2026-12-22"
+    "splits": "2026-12-23"
   },
-  "announced": {
-    "IRE|2026-12-22|1:30": {
-      "symbol": "IRE",
-      "company": "Tidal Trust II Defiance Daily Target 2X Long IREN ETF",
-      "exchange": "NYSE ARCA",
-      "date": "2026-12-22",
-      "ratio": "1:30",
-      "days_left": 0,
-      "source": "https://www.nasdaq.com/market-activity/stock-splits"
-    }
-  }
+  "announced": {}
 }
