@@ -1,7 +1,17 @@
 {
   "seen": [],
   "daily_reports": {
-    "splits": "2026-12-24"
+    "splits": "2026-12-25"
   },
-  "announced": {}
+  "announced": {
+    "FFAI|2026-12-29|1:80": {
+      "symbol": "FFAI",
+      "company": "Faraday Future Intelligent Electric Inc. - Class A Common Stock",
+      "exchange": "NASDAQ",
+      "date": "2026-12-29",
+      "ratio": "1:80",
+      "days_left": 4,
+      "source": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOSFlyLWJLZmw3YVpHYUM4Q0lQZ3BqTmQ5cVAzdHZxSkhqOUxNX0p1d3hLbVFxR3BiYVk5dG92cllEbndVYlRvWjNvODVpTFRmc0dOSldtbzhRYUY4M0JibV93Q05iRndsUHh4Rm1OVFZucGlPM1Joa3p4S25zem9rN0swODhhMkRLR0pXTzV2d1dYbHR5QVI5MFVJVFc3cmtoeUFlZ1pHRkRMTDQ2RVRZUEtRM2VQaW5xYy1IVTlfN1FLLXZGcmlLS0xxZERneUJISmNGWkFBQVdqbk1wS0tzWWozamJ4dkJGeS1VXzBwS1lfdm1tTzRpazBLTlZwTzMxaTVMVQ?oc=5"
+    }
+  }
 }
